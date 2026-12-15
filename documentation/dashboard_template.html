@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Personal Expense & Budget Dashboard – prototype</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f4f7;color:#142c42;font:15px system-ui,sans-serif}main{max-width:1400px;margin:auto;padding:28px}h1{font-size:30px;margin:0 0 5px}h2{font-size:17px;margin:0 0 10px}p{margin:4px 0 15px;color:#52677b}.filters,.cards,.charts{display:grid;gap:12px;margin:16px 0}.filters{grid-template-columns:repeat(3,1fr) auto}.cards{grid-template-columns:repeat(5,1fr)}.charts{grid-template-columns:1.7fr 1fr}.panel,.card{background:white;border:1px solid #dce4ec;border-radius:12px;padding:16px;min-width:0}.card span{display:block;color:#52677b;font-size:13px}.card strong{display:block;font-size:22px;margin:12px 0 5px}.chart{height:310px}.wide{grid-column:1/-1}label{display:block;font-size:12px;color:#52677b}select,button{font:inherit;color:#142c42;border:1px solid #c7d1db;border-radius:6px;padding:9px;background:white;width:100%}button{align-self:end;cursor:pointer;background:#142c42;color:white}#budgetNote{margin:0;font-size:13px}.footer{font-size:12px;margin-top:12px}@media(max-width:850px){main{padding:16px}.cards{grid-template-columns:repeat(2,1fr)}.charts{grid-template-columns:1fr}.filters{grid-template-columns:repeat(2,1fr)}}
+</style><script>/*__PLOTLY__*/</script></head><body><main><h1>Personal Expense & Budget Dashboard</h1><p>Power BI design prototype — January–June 2026, synthetic data</p>
+<div class="filters"><div><label for="month">Month</label><select id="month"><option value="">All months</option></select></div><div><label for="category">Category</label><select id="category"><option value="">All categories</option></select></div><div><label for="payment">Payment method</label><select id="payment"><option value="">All methods</option></select></div><button id="reset">Reset filters</button></div>
+<div class="cards"><div class="card"><span>Net expenditure</span><strong id="net"></strong><span>After refunds</span></div><div class="card"><span>Gross expenditure</span><strong id="gross"></strong></div><div class="card"><span>Refunds</span><strong id="refund"></strong></div><div class="card"><span>Transactions</span><strong id="count"></strong></div><div class="card"><span>Budget variance</span><strong id="variance"></strong><span id="budgetLabel"></span></div></div>
+<div class="charts"><section class="panel"><h2>Monthly expenditure vs. budget</h2><div class="chart" id="bar"></div><p id="budgetNote"></p></section><section class="panel"><h2>Expenditure by category</h2><div class="chart" id="pie"></div></section><section class="panel wide"><h2>Monthly expenditure trend</h2><div class="chart" id="trend"></div></section></div><p class="footer">Interactive HTML simulation from the original cleaned data. This is not a native Power BI report or .pbix file.</p>
+</main><script>
+const rows=/*__DATA__*/; const months=/*__MONTHS__*/;
+const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:2}),monthName=m=>new Date(m+'-01T00:00:00').toLocaleDateString('en-GB',{month:'short',year:'numeric'});
+function options(id,values,format=x=>x){for(const v of values){const o=document.createElement('option');o.value=v;o.textContent=format(v);$(id).append(o)}}
+options('month',months,monthName);options('category',[...new Set(rows.map(r=>r.Category))].sort());options('payment',[...new Set(rows.map(r=>r.Payment_Method))].sort());
+const sum=a=>a.reduce((s,r)=>s+r.Amount,0), colors=['#147d92','#3b9e93','#93c5d0','#646db0','#d7a647','#a0aebd','#5e797d'];
+const chartLayout={margin:{l:55,r:15,t:15,b:45},paper_bgcolor:'white',plot_bgcolor:'white',font:{family:'system-ui, sans-serif',color:'#304a5c'},showlegend:false,yaxis:{tickprefix:'₹',gridcolor:'#e3e9ef'}};
+const config={responsive:true,displayModeBar:false};
+function update(){
+ const m=$('month').value,c=$('category').value,p=$('payment').value,ms=m?[m]:months,full=!c&&!p;
+ const data=rows.filter(r=>(!m||r.Month===m)&&(!c||r.Category===c)&&(!p||r.Payment_Method===p));
+ const net=sum(data),gross=sum(data.filter(r=>r.Amount>0)),refund=-sum(data.filter(r=>r.Amount<0)),vals=ms.map(k=>sum(data.filter(r=>r.Month===k))),names=ms.map(monthName),variance=net-ms.length*15000;
+ $('net').textContent=fmt(net);$('gross').textContent=fmt(gross);$('refund').textContent=fmt(refund);$('count').textContent=data.length;$('variance').textContent=full?fmt(variance):'—';$('budgetLabel').textContent=full?(variance>0?'Over budget':'Within budget'):'Full-month view only';
+ const breach=vals.filter(v=>v>15000).length;$('budgetNote').textContent=full?breach+' of '+ms.length+' months exceed ₹15,000.':'Budget adherence disabled for category/payment filters.';
+ Plotly.react('bar',[{type:'bar',x:names,y:vals,marker:{color:vals.map(v=>full&&v>15000?'#d26b55':'#278f92')},name:'Net expenditure'},...(full?[{type:'scatter',x:names,y:ms.map(()=>15000),mode:'lines+markers',line:{color:'#34495e',dash:'dash'},name:'Monthly budget'}]:[])],{...chartLayout,showlegend:full,legend:{orientation:'h',y:-.25}},config);
+ const groups={};for(const r of data)groups[r.Category]=(groups[r.Category]||0)+r.Amount;const pairs=Object.entries(groups).sort((a,b)=>b[1]-a[1]);
+ const positive=pairs.length&&pairs.every(x=>x[1]>=0)&&pairs.some(x=>x[1]>0);
+ if(positive)Plotly.react('pie',[{type:'pie',labels:pairs.map(x=>x[0]),values:pairs.map(x=>x[1]),hole:.58,marker:{colors},textinfo:'percent'}],{...chartLayout,showlegend:true,legend:{orientation:'h',y:-.16},margin:{l:10,r:10,t:10,b:45}},config);
+ else Plotly.react('pie',[{type:'bar',x:pairs.map(x=>x[0]),y:pairs.map(x=>x[1]),marker:{color:'#147d92'}}],chartLayout,config);
+ Plotly.react('trend',[{type:'scatter',x:names,y:vals,mode:'lines+markers',fill:'tozeroy',line:{color:'#147d92',width:3},name:'Net expenditure'}],chartLayout,config);
+}
+for(const id of ['month','category','payment'])$(id).addEventListener('change',update);
+$('reset').addEventListener('click',()=>{for(const id of ['month','category','payment'])$(id).value='';update()});update();
+</script></body></html>

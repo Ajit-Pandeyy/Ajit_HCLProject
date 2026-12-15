@@ -78,3 +78,6 @@ All cleaned datasets, charts, and insights will be generated inside the `outputs
 
 ## Supplementary deliverables
 See sql/README.md for the Oracle schema, SQL*Loader control, analysis views, and PL/SQL budget procedure. See documentation/ for the ER diagram, verified CSV reconciliation and Power BI setup instructions. Oracle and Power BI Desktop were not executed in this environment.
+
+## Interactive dashboard prototype
+Open outputs/power_bi_dashboard.html in a browser (offline). It is a Plotly-based simulation, not a native Power BI .pbix. The corresponding static preview is outputs/power_bi_dashboard_preview.png. Run python generate_dashboard.py to regenerate both.
