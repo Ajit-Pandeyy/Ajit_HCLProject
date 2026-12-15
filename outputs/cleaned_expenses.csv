@@ -1,0 +1,147 @@
+Transaction_ID,Date,Category,Description,Amount,Payment_Method,Month,Month_Label
+TXN0117,2026-01-01,Entertainment,Movie Ticket,507.27,Net Banking,2026-01,Jan 2026
+TXN0021,2026-01-02,Bills,Wi-Fi Internet Bill,970.3,Debit Card,2026-01,Jan 2026
+TXN0038,2026-01-03,Bills,Electricity Share,791.09,UPI,2026-01,Jan 2026
+TXN0003,2026-01-03,Food,Online Food Delivery,518.46,Debit Card,2026-01,Jan 2026
+TXN0080,2026-01-09,Food,Dinner with Friends,418.29,UPI,2026-01,Jan 2026
+TXN0146,2026-01-10,Shopping,Backpack / Bag,613.18,UPI,2026-01,Jan 2026
+TXN0137,2026-01-10,Food,Grocery Store,705.13,UPI,2026-01,Jan 2026
+TXN0123,2026-01-10,Shopping,Backpack / Bag,904.13,UPI,2026-01,Jan 2026
+TXN0030,2026-01-12,Bills,Electricity Share,738.08,UPI,2026-01,Jan 2026
+TXN0083,2026-01-14,Food,Online Food Delivery,347.8,Debit Card,2026-01,Jan 2026
+TXN0127,2026-01-21,Transport,Cab Ride,454.72,Cash,2026-01,Jan 2026
+TXN0024,2026-01-24,Food,Online Food Delivery,362.89,Cash,2026-01,Jan 2026
+TXN0074,2026-01-24,Miscellaneous,Laundry Service,353.69,Cash,2026-01,Jan 2026
+TXN0026,2026-01-24,Bills,Electricity Share,1502.66,Net Banking,2026-01,Jan 2026
+TXN0097,2026-01-25,Bills,Mobile Recharge,563.4,Cash,2026-01,Jan 2026
+TXN0076,2026-01-28,Food,Tea & Snacks,109.95,UPI,2026-01,Jan 2026
+TXN0086,2026-01-29,Transport,Bus Pass,457.19,Debit Card,2026-01,Jan 2026
+TXN0128,2026-01-31,Transport,Cab Ride,469.45,Cash,2026-01,Jan 2026
+TXN0068,2026-01-31,Transport,Refund: Cancelled Cab Ride,-180.0,Debit Card,2026-01,Jan 2026
+TXN0094,2026-02-02,Food,Tea & Snacks,92.59,Debit Card,2026-02,Feb 2026
+TXN0041,2026-02-04,Education,Online Course Fee,757.45,UPI,2026-02,Feb 2026
+TXN0073,2026-02-06,Miscellaneous,Haircut & Grooming,174.09,Credit Card,2026-02,Feb 2026
+TXN0071,2026-02-08,Education,Online Course Fee,1729.51,Cash,2026-02,Feb 2026
+TXN0115,2026-02-09,Transport,Auto Rickshaw Fare,147.98,UPI,2026-02,Feb 2026
+TXN0064,2026-02-11,Food,Dinner with Friends,570.65,Debit Card,2026-02,Feb 2026
+TXN0014,2026-02-15,Transport,Fuel Refill,630.93,UPI,2026-02,Feb 2026
+TXN0031,2026-02-19,Miscellaneous,Medical / Pharmacy,464.34,Cash,2026-02,Feb 2026
+TXN0039,2026-02-22,Food,Refund: Cancelled Food Order,-240.0,Cash,2026-02,Feb 2026
+TXN0098,2026-02-26,Miscellaneous,Laundry Service,251.08,UPI,2026-02,Feb 2026
+TXN0102,2026-02-28,Shopping,Footwear,1610.06,Cash,2026-02,Feb 2026
+TXN0099,2026-02-28,Food,Grocery Store,307.96,Cash,2026-02,Feb 2026
+TXN0052,2026-03-02,Education,Notebook & Stationery,288.11,UPI,2026-03,Mar 2026
+TXN0048,2026-03-02,Food,College Canteen Lunch,140.77,Net Banking,2026-03,Mar 2026
+TXN0104,2026-03-03,Entertainment,OTT Subscription,492.04,UPI,2026-03,Mar 2026
+TXN0060,2026-03-03,Bills,Electricity Share,1026.72,UPI,2026-03,Mar 2026
+TXN0140,2026-03-04,Entertainment,Gaming / Bowling,1015.53,UPI,2026-03,Mar 2026
+TXN0120,2026-03-04,Shopping,Online Electronics Accessory,1115.78,UPI,2026-03,Mar 2026
+TXN0006,2026-03-05,Food,Dinner with Friends,443.67,UPI,2026-03,Mar 2026
+TXN0034,2026-03-07,Miscellaneous,Haircut & Grooming,445.3,Cash,2026-03,Mar 2026
+TXN0091,2026-03-07,Shopping,Online Electronics Accessory,560.66,Debit Card,2026-03,Mar 2026
+TXN0036,2026-03-08,Food,Dinner with Friends,856.31,UPI,2026-03,Mar 2026
+TXN0020,2026-03-08,Miscellaneous,Haircut & Grooming,256.23,Debit Card,2026-03,Mar 2026
+TXN0056,2026-03-09,Food,Dinner with Friends,928.09,UPI,2026-03,Mar 2026
+TXN0134,2026-03-09,Bills,Electricity Share,1039.43,Debit Card,2026-03,Mar 2026
+TXN0133,2026-03-11,Food,Grocery Store,383.99,UPI,2026-03,Mar 2026
+TXN0121,2026-03-12,Food,Online Food Delivery,550.57,Net Banking,2026-03,Mar 2026
+TXN0007,2026-03-12,Bills,Electricity Share,750.12,Cash,2026-03,Mar 2026
+TXN0111,2026-03-16,Food,Dinner with Friends,528.27,Debit Card,2026-03,Mar 2026
+TXN0105,2026-03-18,Food,Grocery Store,1018.09,UPI,2026-03,Mar 2026
+TXN0089,2026-03-18,Bills,Electricity Share,1608.27,UPI,2026-03,Mar 2026
+TXN0061,2026-03-18,Entertainment,Movie Ticket,364.09,Debit Card,2026-03,Mar 2026
+TXN0033,2026-03-18,Food,Online Food Delivery,234.68,Credit Card,2026-03,Mar 2026
+TXN0090,2026-03-19,Education,Online Course Fee,1280.96,UPI,2026-03,Mar 2026
+TXN0118,2026-03-21,Food,College Canteen Lunch,94.75,Cash,2026-03,Mar 2026
+TXN0079,2026-03-21,Shopping,Footwear,1258.46,Credit Card,2026-03,Mar 2026
+TXN0009,2026-03-21,Miscellaneous,Online Course Fee,1473.67,Debit Card,2026-03,Mar 2026
+TXN0035,2026-03-22,Education,Photocopy & Printing,168.15,Credit Card,2026-03,Mar 2026
+TXN0057,2026-03-22,Education,Photocopy & Printing,57.19,UPI,2026-03,Mar 2026
+TXN0092,2026-03-22,Education,Online Course Fee,1641.3,UPI,2026-03,Mar 2026
+TXN0087,2026-03-23,Transport,Auto Rickshaw Fare,163.47,UPI,2026-03,Mar 2026
+TXN0067,2026-03-24,Shopping,Backpack / Bag,720.86,Debit Card,2026-03,Mar 2026
+TXN0042,2026-03-24,Food,College Canteen Lunch,137.33,UPI,2026-03,Mar 2026
+TXN0142,2026-03-24,Education,Online Course Fee,951.41,Net Banking,2026-03,Mar 2026
+TXN0129,2026-03-24,Shopping,Footwear,813.79,Debit Card,2026-03,Mar 2026
+TXN0132,2026-03-25,Shopping,Backpack / Bag,804.88,UPI,2026-03,Mar 2026
+TXN0015,2026-03-25,Entertainment,OTT Subscription,322.94,Cash,2026-03,Mar 2026
+TXN0049,2026-03-26,Entertainment,Gaming / Bowling,722.23,UPI,2026-03,Mar 2026
+TXN0116,2026-03-29,Transport,Cab Ride,473.15,UPI,2026-03,Mar 2026
+TXN0070,2026-03-29,Miscellaneous,Medical / Pharmacy,682.46,Credit Card,2026-03,Mar 2026
+TXN0065,2026-03-30,Bills,Mobile Recharge,429.93,Debit Card,2026-03,Mar 2026
+TXN0051,2026-03-31,Food,Online Food Delivery,619.56,UPI,2026-03,Mar 2026
+TXN0126,2026-04-02,Entertainment,Refund: Cancelled Movie Ticket,-310.0,Debit Card,2026-04,Apr 2026
+TXN0044,2026-04-05,Transport,Bus Pass,658.72,UPI,2026-04,Apr 2026
+TXN0028,2026-04-07,Food,Grocery Store,701.46,Debit Card,2026-04,Apr 2026
+TXN0135,2026-04-07,Miscellaneous,Tea & Snacks,132.09,UPI,2026-04,Apr 2026
+TXN0019,2026-04-09,Entertainment,Concert / College Fest Pass,560.71,Credit Card,2026-04,Apr 2026
+TXN0131,2026-04-11,Bills,Mobile Recharge,505.26,UPI,2026-04,Apr 2026
+TXN0081,2026-04-12,Entertainment,Gaming / Bowling,940.54,UPI,2026-04,Apr 2026
+TXN0107,2026-04-14,Food,Tea & Snacks,76.97,UPI,2026-04,Apr 2026
+TXN0138,2026-04-16,Shopping,Footwear,1694.32,UPI,2026-04,Apr 2026
+TXN0037,2026-04-19,Food,College Canteen Lunch,111.04,Cash,2026-04,Apr 2026
+TXN0055,2026-04-20,Food,Online Food Delivery,461.41,Debit Card,2026-04,Apr 2026
+TXN0017,2026-04-23,Transport,Cab Ride,277.46,UPI,2026-04,Apr 2026
+TXN0004,2026-04-23,Education,Photocopy & Printing,121.73,UPI,2026-04,Apr 2026
+TXN0141,2026-04-25,Education,Notebook & Stationery,335.5,UPI,2026-04,Apr 2026
+TXN0005,2026-04-26,Bills,Wi-Fi Internet Bill,760.62,Debit Card,2026-04,Apr 2026
+TXN0053,2026-04-28,Food,Online Food Delivery,606.76,UPI,2026-04,Apr 2026
+TXN0062,2026-04-30,Education,Notebook & Stationery,160.65,UPI,2026-04,Apr 2026
+TXN0001,2026-05-01,Entertainment,OTT Subscription,422.67,UPI,2026-05,May 2026
+TXN0066,2026-05-02,Food,Grocery Store,724.37,Debit Card,2026-05,May 2026
+TXN0010,2026-05-02,Education,Online Course Fee,1633.57,Net Banking,2026-05,May 2026
+TXN0058,2026-05-03,Food,Online Food Delivery,290.39,Net Banking,2026-05,May 2026
+TXN0124,2026-05-03,Education,Notebook & Stationery,119.84,UPI,2026-05,May 2026
+TXN0114,2026-05-03,Education,Notebook & Stationery,296.45,Credit Card,2026-05,May 2026
+TXN0145,2026-05-05,Education,Photocopy & Printing,82.03,UPI,2026-05,May 2026
+TXN0144,2026-05-05,Food,College Canteen Lunch,110.52,Debit Card,2026-05,May 2026
+TXN0012,2026-05-06,Transport,Auto Rickshaw Fare,202.16,Debit Card,2026-05,May 2026
+TXN0047,2026-05-06,Transport,Cab Ride,280.04,UPI,2026-05,May 2026
+TXN0103,2026-05-09,Entertainment,Concert / College Fest Pass,486.33,Debit Card,2026-05,May 2026
+TXN0143,2026-05-10,Food,Grocery Store,687.79,UPI,2026-05,May 2026
+TXN0139,2026-05-11,Transport,Cab Ride,297.95,UPI,2026-05,May 2026
+TXN0025,2026-05-11,Food,Tea & Snacks,81.7,UPI,2026-05,May 2026
+TXN0054,2026-05-13,Food,Online Food Delivery,587.75,UPI,2026-05,May 2026
+TXN0088,2026-05-13,Education,Notebook & Stationery,253.3,Debit Card,2026-05,May 2026
+TXN0078,2026-05-13,Transport,Metro Card Recharge,255.55,Net Banking,2026-05,May 2026
+TXN0016,2026-05-13,Food,Grocery Store,435.14,Credit Card,2026-05,May 2026
+TXN0022,2026-05-14,Education,Photocopy & Printing,63.65,UPI,2026-05,May 2026
+TXN0077,2026-05-15,Transport,Auto Rickshaw Fare,170.17,UPI,2026-05,May 2026
+TXN0095,2026-05-15,Transport,Fuel Refill,1080.63,UPI,2026-05,May 2026
+TXN0096,2026-05-16,Transport,Auto Rickshaw Fare,125.5,Debit Card,2026-05,May 2026
+TXN0101,2026-05-17,Transport,Fuel Refill,485.3,UPI,2026-05,May 2026
+TXN0027,2026-05-17,Bills,Electricity Share,896.66,Cash,2026-05,May 2026
+TXN0029,2026-05-17,Bills,Electricity Share,1303.15,UPI,2026-05,May 2026
+TXN0100,2026-05-18,Education,Refund: Returned Reference Book,-420.0,Debit Card,2026-05,May 2026
+TXN0008,2026-05-18,Food,Tea & Snacks,124.15,UPI,2026-05,May 2026
+TXN0069,2026-05-19,Shopping,Backpack / Bag,652.16,UPI,2026-05,May 2026
+TXN0013,2026-05-22,Shopping,Refund: Returned Clothing Item,-650.0,Debit Card,2026-05,May 2026
+TXN0002,2026-05-22,Entertainment,Movie Ticket,558.0,Debit Card,2026-05,May 2026
+TXN0106,2026-05-23,Food,Tea & Snacks,60.3,UPI,2026-05,May 2026
+TXN0136,2026-05-23,Shopping,Backpack / Bag,909.52,UPI,2026-05,May 2026
+TXN0112,2026-05-24,Food,Tea & Snacks,51.19,Credit Card,2026-05,May 2026
+TXN0032,2026-05-25,Miscellaneous,Online Electronics Accessory,628.02,UPI,2026-05,May 2026
+TXN0122,2026-05-25,Bills,Electricity Share,1617.45,UPI,2026-05,May 2026
+TXN0043,2026-05-26,Bills,Wi-Fi Internet Bill,704.67,UPI,2026-05,May 2026
+TXN0110,2026-05-26,Education,Notebook & Stationery,111.48,UPI,2026-05,May 2026
+TXN0075,2026-05-26,Food,Grocery Store,856.52,Cash,2026-05,May 2026
+TXN0011,2026-05-28,Food,Dinner with Friends,358.02,UPI,2026-05,May 2026
+TXN0125,2026-05-28,Education,Textbooks & Reference Guides,625.31,Cash,2026-05,May 2026
+TXN0108,2026-05-31,Education,Photocopy & Printing,141.58,UPI,2026-05,May 2026
+TXN0045,2026-06-03,Shopping,Clothing Purchase,1166.16,UPI,2026-06,Jun 2026
+TXN0059,2026-06-03,Miscellaneous,Footwear,862.21,UPI,2026-06,Jun 2026
+TXN0082,2026-06-04,Transport,Fuel Refill,961.75,UPI,2026-06,Jun 2026
+TXN0119,2026-06-07,Bills,Wi-Fi Internet Bill,1099.43,UPI,2026-06,Jun 2026
+TXN0093,2026-06-08,Miscellaneous,Notebook & Stationery,284.48,Cash,2026-06,Jun 2026
+TXN0109,2026-06-10,Entertainment,Concert / College Fest Pass,432.21,Debit Card,2026-06,Jun 2026
+TXN0072,2026-06-14,Miscellaneous,Haircut & Grooming,229.63,Credit Card,2026-06,Jun 2026
+TXN0018,2026-06-15,Food,Grocery Store,709.93,UPI,2026-06,Jun 2026
+TXN0023,2026-06-17,Food,Online Food Delivery,331.31,Credit Card,2026-06,Jun 2026
+TXN0113,2026-06-18,Food,Tea & Snacks,130.72,Debit Card,2026-06,Jun 2026
+TXN0040,2026-06-19,Shopping,Backpack / Bag,1030.56,Cash,2026-06,Jun 2026
+TXN0063,2026-06-24,Shopping,Footwear,1853.35,UPI,2026-06,Jun 2026
+TXN0084,2026-06-24,Education,Online Course Fee,670.02,UPI,2026-06,Jun 2026
+TXN0130,2026-06-25,Shopping,Backpack / Bag,1103.62,Cash,2026-06,Jun 2026
+TXN0050,2026-06-26,Shopping,Backpack / Bag,766.32,UPI,2026-06,Jun 2026
+TXN0046,2026-06-27,Food,College Canteen Lunch,160.43,Credit Card,2026-06,Jun 2026
+TXN0085,2026-06-30,Transport,Bus Pass,452.29,Debit Card,2026-06,Jun 2026

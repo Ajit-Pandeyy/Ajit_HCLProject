@@ -1,0 +1,12 @@
+Personal Expense Tracker & Budget Dashboard — Key Insights (Synthetic Dataset)
+============================================================================
+
+1. Overall Spending & Refund Impact: Across 146 cleaned transactions (after removing 4 duplicates and imputing 5 missing categories), gross expenditure was ₹83,508.17. Accounting for ₹1,800.00 in refunds reduced the net 6-month expenditure to ₹81,708.17 (average ₹13,618.03/month).
+
+2. Dominant Expense Categories: 'Shopping' was the highest-spending category at ₹16,927.81 (20.7% of net spend), followed by 'Food' at ₹16,787.67 (20.6%). Together, these two categories account for 41.3% of total spending.
+
+3. Budget Adherence (₹15,000/month): 2 out of 6 months exceeded the ₹15,000 monthly budget: Mar 2026 (₹26,863.21, +₹11,863.21), May 2026 (₹17,700.98, +₹2,700.98).
+
+4. Peak vs. Lowest Spending Month: Spending peaked in Mar 2026 at ₹26,863.21, while Feb 2026 had the lowest expenditure at ₹6,496.64 — a difference of ₹20,366.57.
+
+5. Transaction Distribution (NumPy): Individual net transaction amounts have a mean of ₹559.64, a median of ₹485.81, and a standard deviation of ₹452.14. The mean being higher than the median indicates a right-skewed distribution driven by occasional high-value purchases (e.g., bills, shopping, or courses).
