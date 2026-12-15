@@ -1,0 +1,12 @@
+Independent CSV reconciliation (Python; Oracle and Power BI not executed)
+Raw records: 150
+Duplicate records removed: 4
+Cleaned records: 146
+Missing categories imputed: 5
+Refund records: 5
+Gross expenditure: 83508.17
+Refund amount: 1800.0
+Net expenditure: 81708.17
+Monthly totals/flags matched output CSV: 6/6
+Over-budget months: 2026-03, 2026-05
+Highest category: Shopping (16927.81)

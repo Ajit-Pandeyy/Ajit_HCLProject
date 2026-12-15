@@ -74,3 +74,7 @@ python expense_analysis.py
 ```
 
 All cleaned datasets, charts, and insights will be generated inside the `outputs/` directory.
+
+
+## Supplementary deliverables
+See sql/README.md for the Oracle schema, SQL*Loader control, analysis views, and PL/SQL budget procedure. See documentation/ for the ER diagram, verified CSV reconciliation and Power BI setup instructions. Oracle and Power BI Desktop were not executed in this environment.
